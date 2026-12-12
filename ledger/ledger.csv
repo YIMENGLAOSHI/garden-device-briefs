@@ -1,1 +1,2 @@
 record_id,date,project,batch,source_partner,research_phase,operator,prereg_commit,raw_file,raw_sha256,verdict,notes
+PB-B1,2026-12-12,garden-device-briefs,pb-b1,-,Confirmatory,QwenWork(author-directed),bac19c15,docs/PB-B1-RESULT.md,544cf82a0116127fd1dfb56fbdc8f67e7a7b3fab78c0782faa40695686d9413a,证据不足,6/6 n<5; 表格型文档与散文行抽取不匹配; 触发表格感知抽取的PB-B2新预注册
