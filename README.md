@@ -9,7 +9,6 @@
 | 项目 | 关系 |
 |---|---|
 | [garden-templates](https://github.com/yimeng2026/garden-templates) | 专利/领域模板来源 |
-| [garden-patent-pack](https://github.com/yimeng2026/garden-patent-pack) | （如存在）G 系专利论证论文 |
 | [garden-claimcheck](https://github.com/yimeng2026/garden-claimcheck) | 引文-主张核对适用 |
 | [garden-index](https://github.com/yimeng2026/garden-index) | 总目录 |
 
