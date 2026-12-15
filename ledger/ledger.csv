@@ -1,3 +1,3 @@
 record_id,date,project,batch,source_partner,research_phase,operator,prereg_commit,raw_file,raw_sha256,verdict,notes
 PB-B1,2026-12-12,garden-device-briefs,pb-b1,-,Confirmatory,QwenWork(author-directed),bac19c15,docs/PB-B1-RESULT.md,544cf82a0116127fd1dfb56fbdc8f67e7a7b3fab78c0782faa40695686d9413a,证据不足,6/6 n<5; 表格型文档与散文行抽取不匹配; 触发表格感知抽取的PB-B2新预注册
-PB-B2,2026-12-12,garden-device-briefs,pb-b2,-,Confirmatory,QwenWork(author-directed),91d1172c,docs/PB-B2-RESULT.md,91e7e53bc5915c8c,见下,总体SUP 7.1% n=14
+PB-B2,2026-12-12,garden-device-briefs,pb-b2,-,Confirmatory,QwenWork(author-directed),91d1172c,docs/PB-B2-RESULT.md,91e7e53bc5915c8c,证据不足,总体SUP 7.1% n=14; 原值「见下」指向 docs/PB-B2-RESULT.md，其中 P1-P6 逐篇判定均为「证据不足」（各篇 n<5），故取值证据不足
