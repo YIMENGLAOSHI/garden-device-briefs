@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Markdown` · 最近推送 2026-12-12 · 28 次提交 · **千界花园 P1 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Markdown` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-device-briefs/commits/main) · **千界花园 P1 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 六份**中国发明专利申请规范文本 + 国际前沿对标 + 工程化实施路线**：自供电电吸附刹车/离合（P1）、驻极体双稳态锁存器（P2）、振动自供能 EHD 离子风冷却（P3）、信息引擎自供能阈值传感器（P4）、机械非易失存储逻辑阵列（P5）、融合总成可编程机械超材料（P6=P1+P2+P5）。
 
@@ -60,9 +60,9 @@ PY
 
 | 项目 | 关系 |
 |---|---|
-| [garden-templates](https://github.com/yimeng2026/garden-templates) | 专利/领域模板来源 |
-| [garden-claimcheck](https://github.com/yimeng2026/garden-claimcheck) | 引文-主张核对适用 |
-| [garden-index](https://github.com/yimeng2026/garden-index) | 总目录 |
+| [garden-templates](https://github.com/YIMENGLAOSHI/garden-templates) | 专利/领域模板来源 |
+| [garden-claimcheck](https://github.com/YIMENGLAOSHI/garden-claimcheck) | 引文-主张核对适用 |
+| [garden-index](https://github.com/YIMENGLAOSHI/garden-index) | 总目录 |
 
 ## 语料
 `briefs/P1–P6`（6 份 docx，核心技术研发组，2026-12）。
